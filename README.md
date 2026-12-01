@@ -1,5 +1,4 @@
 # Group Project: FM Radio Reciever for Raspberry Pi Pico W
-[Project Preview](https://www.youtube.com/watch?v=dQw4w9WgXcQ&list=RDdQw4w9WgXcQ&start_radio=1)
 
 ## Group Members
 - Áron Kristofori
