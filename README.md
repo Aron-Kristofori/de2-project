@@ -7,6 +7,8 @@
 # Top-Level schematic
 ![Top-Level schematic](./res/block_diagram.svg)
 
+# Wiring Diagram
+![Wiring Diagram](./res/wiring_diagram.png)
 ## Hardware Used
 1. Raspberry Pi Pico W
 2. SI4703 I2C FM Tuner
