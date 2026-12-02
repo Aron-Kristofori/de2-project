@@ -18,14 +18,16 @@ def main():
     decimal = TM1637Decimal(Pin(2),Pin(3))
     
     hardware_reset(Pin(22), Pin(4))
-    i2c = I2C(0, sda=Pin(4), scl=Pin(5), freq=400_000)
+    i2c = I2C(0, sda=Pin(4), scl=Pin(5), freq=100_000)
     tuner = SI4703(i2c)
     oled = sh1106.SH1106_I2C(128, 64, i2c, None, 0x3c)
     
     rot_init = rotary.value()
     pot_init = potentiometer.read_u16()
+    volume = math.floor(pot_init/volume_step)
+    
     ui = RadioDisplay(tuner, oled)
-    ui.set_volume(10)
+    ui.set_volume(volume)
     
     try:
         while True:
