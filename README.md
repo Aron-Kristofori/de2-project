@@ -21,8 +21,9 @@
 I2C, SH1106_I2C, TM1637.hs
 
 ## Responsibilities
-Aron - 3d printed faceplate, peripherals (7-segment, rotary encoder, potentiometer)
-Ondra - SI4703 library, OLED
+Aron - peripherals (7-segment, rotary encoder, potentiometer)
+
+Ondra - FM-Radio library, OLED RDS display
 
 ## Pin/Bus Plan
 
