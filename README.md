@@ -30,8 +30,7 @@ Ondra - SI4703 library
 |Pins |Device |
 |---|---|
 |#31 ADC0; #33 AGND | Potentiometer |
-|#32 ADC1; #33 AGND | ADKeyboard Module V3|
-|#15 DIO ; #14 CLK | 4-digit 7-segment display|
+|#22 DIO ; #21 CLK | 4-digit 7-segment display|
 |#19 SW; #17 DT; #16 CLK | KY-040 Rotary Encoder|
 |#29 RST | SI4703 FM Tuner|
 
