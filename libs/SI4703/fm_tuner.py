@@ -1,7 +1,5 @@
 """
-I love slop coding :p
-
-si4703.py - minimal MicroPython driver for the Silicon Labs Si4703 FM tuner (I2C).
+fm_tuner.py - minimal MicroPython driver for the Silicon Labs Si4703 FM tuner (I2C).
  
 Scope: tune a frequency, set volume, read RDS (PI, PTY, TP, station name, RadioText).
 Defaults are European: 87.5-108 MHz, 100 kHz channel spacing, 50 us de-emphasis.
@@ -9,11 +7,11 @@ Defaults are European: 87.5-108 MHz, 100 kHz channel spacing, 50 us de-emphasis.
 Example (RP2040 pins, adjust for your board):
  
     from machine import Pin, I2C
-    import si4703
+    import fm_tuner
  
-    si4703.hardware_reset(Pin(15), Pin(0))        # RST pin, SDA pin -> BEFORE creating I2C
+    hardware_reset(Pin(15), Pin(0))        # RST pin, SDA pin -> BEFORE creating I2C
     i2c = I2C(0, sda=Pin(0), scl=Pin(1), freq=100_000)
-    radio = si4703.SI4703(i2c)
+    radio = fm_tuner.SI4703(i2c)
  
     radio.set_volume(5)                            # 0..15 (0 = mute)
     print(radio.tune(98.5))                        # returns actual frequency in MHz

@@ -18,11 +18,14 @@
 6. Rotary Encoder - Frequency tuning (KY040)
    
 ## Libraries used
-I2C, SH1106_I2C, TM1637.hs
+- [micropython-rotary](https://github.com/MikeTeachman/micropython-rotary) by Mike Teachman
+- [sh1106.py](https://github.com/robert-hh/SH1106) by Dopieralski, Hammelrath, Weber
+- [micropython-tm1637](https://github.com/mcauser/micropython-tm1637) by Mike Causer
 
 ## Responsibilities
-Aron - 3d printed faceplate, peripherals (7-segment, rotary encoder, potentiometer)
-Ondra - SI4703 library, OLED
+Aron - peripherals (7-segment, rotary encoder, potentiometer)
+
+Ondra - FM-Radio library, OLED RDS display
 
 ## Pin/Bus Plan
 

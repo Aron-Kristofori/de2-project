@@ -1,5 +1,5 @@
 """
-radio_display.py - show Si4703 RDS info and volume on a small SH1106 OLED (128x64).
+display.py - show Si4703 RDS info and volume on a small SH1106 OLED (128x64).
  
 Screen layout (8x8 font, 16 characters per line):
  
@@ -21,11 +21,11 @@ Example:
  
     from machine import Pin, I2C
     import si4703, sh1106
-    from radio_display import RadioDisplay
+    from display import RadioDisplay
  
-    si4703.hardware_reset(Pin(22), Pin(0))          # before creating the I2C bus
+    hardware_reset(Pin(22), Pin(0))          # before creating the I2C bus
     i2c = I2C(0, sda=Pin(0), scl=Pin(1), freq=400_000)
-    radio = si4703.SI4703(i2c)
+    radio = fm_tuner.SI4703(i2c)
     oled = sh1106.SH1106_I2C(128, 64, i2c, None, 0x3c)
  
     radio.tune(98.5)
