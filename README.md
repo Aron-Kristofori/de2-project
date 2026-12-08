@@ -16,14 +16,13 @@
 4. Potentiometer - Volume setting
 5. 4-Digit LED Display - Frequency display (TM1637)
 6. Rotary Encoder - Frequency tuning (KY040)
-7. ADKeyboard Module V3
    
 ## Libraries used
 I2C, SH1106_I2C, TM1637.hs
 
 ## Responsibilities
-Aron - 3d printed faceplate, peripherals (OLED, 7-segment, rotary encoder, potentiometer, ADKeyboard Module V3)
-Ondra - SI4703 library
+Aron - 3d printed faceplate, peripherals (7-segment, rotary encoder, potentiometer)
+Ondra - SI4703 library, OLED
 
 ## Pin/Bus Plan
 
