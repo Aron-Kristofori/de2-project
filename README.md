@@ -5,7 +5,7 @@
 - Ondřej Polášek
 
 # Top-Level schematic
-![Top-Level schematic](./res/block_diagram.svg)
+![Top-Level schematic](./res/toplevelschematic.svg)
 
 # Wiring Diagram
 ![Wiring Diagram](./res/wiring_diagram.svg)
