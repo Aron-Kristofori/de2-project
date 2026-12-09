@@ -3,6 +3,8 @@ This group project implemented an FM Radio Receiver, using the Si4703 chip, cont
 
 To get started it's enough to clone the repo and follow the Wiring Diagram. Use the rotary encoder to set the frequency and the potentiometer to set the volume.
 
+Visit https://aron-kristofori.github.io/de2-project/ for the Sphinx documentation.
+
 ## Group Members
 - Áron Kristofori
 - Ondřej Polášek
@@ -58,4 +60,5 @@ Bus Plan
 
 ## Timing plan
 The Pico runs a control loop where all the input devices are polled, then if any changes are detected, commands are sent to the respective output devices.
+A timer that runs at least every 40ms is used to poll RDS information and draw it to the OLED display.
 The loop then sleeps for 50ms before beginning again.
