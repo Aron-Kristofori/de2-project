@@ -3,11 +3,9 @@ This group project implemented an FM Radio Receiver, using the Si4703 chip, cont
 
 To get started it's enough to clone the repo and follow the Wiring Diagram. Use the rotary encoder to set the frequency and the potentiometer to set the volume.
 
-<<<<<<< HEAD
-![Poster](./res/de2_poster.pdf)
-=======
 Visit https://aron-kristofori.github.io/de2-project/ for the Sphinx documentation.
->>>>>>> 1e73c141e721efc3418e0430985f2988d2da6050
+
+![Poster](./res/de2_poster.pdf)
 
 ## Group Members
 - Áron Kristofori
