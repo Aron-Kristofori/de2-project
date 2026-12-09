@@ -21,6 +21,7 @@
 - [micropython-rotary](https://github.com/MikeTeachman/micropython-rotary) by Mike Teachman
 - [sh1106.py](https://github.com/robert-hh/SH1106) by Dopieralski, Hammelrath, Weber
 - [micropython-tm1637](https://github.com/mcauser/micropython-tm1637) by Mike Causer
+- MicroPython v1.29.0
 
 ## Responsibilities
 Aron - peripherals (7-segment, rotary encoder, potentiometer)
