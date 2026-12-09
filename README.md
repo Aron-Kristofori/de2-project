@@ -47,16 +47,16 @@ Ondra - FM-Radio library, OLED RDS display
 
 |Pins |Device |
 |---|---|
-|#31 ADC0; #33 AGND | Potentiometer |
-|#22 DIO ; #21 CLK | 4-digit 7-segment display|
-|#19 SW; #17 DT; #16 CLK | KY-040 Rotary Encoder|
-|#29 RST | SI4703 FM Tuner|
+|#26 ADC0 | Potentiometer |
+|#17 DIO ; #16 CLK | 4-digit 7-segment display|
+|#13 DT; #12 CLK | KY-040 Rotary Encoder|
+|#22 RST | SI4703 FM Tuner|
 
 Bus Plan
 |Bus |Device |
 |---|---|
-|I2C0 (#6 SDA, #7 SCL)| SI4703 FM Tuner|
-|I2C0 (#6 SDA, #7 SCL)| SH1106 OLED Display|
+|I2C0 (#4 SDA, #5 SCL)| SI4703 FM Tuner|
+|I2C0 (#4 SDA, #5 SCL)| SH1106 OLED Display|
 
 ## Timing plan
 The Pico runs a control loop where all the input devices are polled, then if any changes are detected, commands are sent to the respective output devices.
