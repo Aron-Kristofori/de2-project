@@ -1,4 +1,7 @@
-# Group Project: FM Radio Reciever for Raspberry Pi Pico W
+# Group Project: FM Radio Receiver for Raspberry Pi Pico W
+This group project implemented an FM Radio Receiver, using the Si4703 chip, controlled by the Raspberry Pi Pico W. The Pico was the central component, coordinating input and output components via logic specified in src/main.py. The finished FM Radio Receiver can be tuned using a rotary encoder, the volume can be adjusted with a potentiometer. The commands are sent to the Si4703 board which takes the FM signal from the headphone cable and also has an integrated Audio Amplifier. Information can be seen on an OLED screen, which shows the  volume and RDS information of the radio station. The frequency is displayed on a separate 4-digit 7-segment display.
+
+To get started it's enough to clone the repo and follow the Wiring Diagram. Use the rotary encoder to set the frequency and the potentiometer to set the volume.
 
 ## Group Members
 - Áron Kristofori
@@ -42,3 +45,7 @@ Bus Plan
 |---|---|
 |I2C0 (#6 SDA, #7 SCL)| SI4703 FM Tuner|
 |I2C0 (#6 SDA, #7 SCL)| SH1106 OLED Display|
+
+## Timing plan
+The Pico runs a control loop where all the input devices are polled, then if any changes are detected, commands are sent to the respective output devices.
+The loop then sleeps for 50ms before beginning again.
