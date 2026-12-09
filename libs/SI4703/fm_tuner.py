@@ -4,7 +4,7 @@ fm_tuner.py - minimal MicroPython driver for the Silicon Labs Si4703 FM tuner (I
 Scope: tune a frequency, set volume, read RDS (PI, PTY, TP, station name, RadioText).
 Defaults are European: 87.5-108 MHz, 100 kHz channel spacing, 50 us de-emphasis.
  
-Example (RP2040 pins, adjust for your board):
+Example (RP2040 pins, adjust for your board)::
  
     from machine import Pin, I2C
     import fm_tuner
