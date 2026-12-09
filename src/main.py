@@ -15,7 +15,7 @@ def main():
     
     rotary = RotaryIRQ(pin_num_clk=12, pin_num_dt=13,min_val=0,max_val=205, reverse=True, range_mode=RotaryIRQ.RANGE_WRAP)
     potentiometer = ADC(26)
-    decimal = TM1637Decimal(Pin(2),Pin(3))
+    decimal = TM1637Decimal(Pin(16),Pin(17))
     
     hardware_reset(Pin(22), Pin(4))
     i2c = I2C(0, sda=Pin(4), scl=Pin(5), freq=100_000)
