@@ -3,6 +3,8 @@ This group project implemented an FM Radio Receiver, using the Si4703 chip, cont
 
 To get started it's enough to clone the repo and follow the Wiring Diagram. Use the rotary encoder to set the frequency and the potentiometer to set the volume.
 
+![Poster](./res/de2_poster.pdf)
+
 ## Group Members
 - Áron Kristofori
 - Ondřej Polášek
