@@ -26,6 +26,16 @@ To get started it's enough to clone the repo and follow the Wiring Diagram. Use 
 - [micropython-tm1637](https://github.com/mcauser/micropython-tm1637) by Mike Causer
 - MicroPython v1.29.0
 
+## Documentation
+Sphinx documentation for the libraries in `libs/` is in `docs/`. Build it with:
+
+```sh
+python3 -m pip install -r docs/requirements.txt
+python3 -m sphinx -b html docs docs/_build/html
+```
+
+Open `docs/_build/html/index.html` to view the generated documentation.
+
 ## Responsibilities
 Aron - peripherals (7-segment, rotary encoder, potentiometer)
 
