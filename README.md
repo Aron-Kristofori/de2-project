@@ -3,7 +3,11 @@ This group project implemented an FM Radio Receiver, using the Si4703 chip, cont
 
 To get started it's enough to clone the repo and follow the Wiring Diagram. Use the rotary encoder to set the frequency and the potentiometer to set the volume.
 
+<<<<<<< HEAD
 ![Poster](./res/de2_poster.pdf)
+=======
+Visit https://aron-kristofori.github.io/de2-project/ for the Sphinx documentation.
+>>>>>>> 1e73c141e721efc3418e0430985f2988d2da6050
 
 ## Group Members
 - Áron Kristofori
@@ -47,17 +51,18 @@ Ondra - FM-Radio library, OLED RDS display
 
 |Pins |Device |
 |---|---|
-|#31 ADC0; #33 AGND | Potentiometer |
-|#22 DIO ; #21 CLK | 4-digit 7-segment display|
-|#19 SW; #17 DT; #16 CLK | KY-040 Rotary Encoder|
-|#29 RST | SI4703 FM Tuner|
+|#26 ADC0 | Potentiometer |
+|#17 DIO ; #16 CLK | 4-digit 7-segment display|
+|#13 DT; #12 CLK | KY-040 Rotary Encoder|
+|#22 RST | SI4703 FM Tuner|
 
 Bus Plan
 |Bus |Device |
 |---|---|
-|I2C0 (#6 SDA, #7 SCL)| SI4703 FM Tuner|
-|I2C0 (#6 SDA, #7 SCL)| SH1106 OLED Display|
+|I2C0 (#4 SDA, #5 SCL)| SI4703 FM Tuner|
+|I2C0 (#4 SDA, #5 SCL)| SH1106 OLED Display|
 
 ## Timing plan
 The Pico runs a control loop where all the input devices are polled, then if any changes are detected, commands are sent to the respective output devices.
+A timer that runs at least every 40ms is used to poll RDS information and draw it to the OLED display.
 The loop then sleeps for 50ms before beginning again.
